@@ -13,3 +13,27 @@ Here you can find selected projects in Quantitative Finance, Financial Engineeri
 | **Early Earning System - Market Anomaly Detection** | Built machine learning models to detect financial markets anomalies, enabling timely risk alerts and improving detection reliability. | PyTorch, Scikit-learn | [Repo](https://github.com/micolcavazzoli/Early-Earning-System-Market-Anomaly-Detection) |
 | **Realized Volatility Forecasting** | Developed LSTM neural network to forecast short-term realized volatility using high-frequency financial data. Compared their performance with traditional statistical approaches to evaluate the trade-off between predictive accuracy and model interpretability. | Python, R, TensorFlow | [Repo](https://github.com/micolcavazzoli/Optiver-Realized-Volatility-Prediction) |
 | **Lookback Option Pricing** | Developed a C++ Monte Carlo pricing engine for European floating-strike lookback options in the Black-Scholes model, and built a VBA-based Excel interface connected via Dynamic Link Library (DLL). | C++, VBA, Excel | [Repo](https://github.com/micolcavazzoli/ITProject_Cavazzoli_Tomaino) |
+
+## Technical Skills
+
+![Python](https://img.shields.io/badge/Python-Programming-blue?style=for-the-badge&logo=python)
+![C++](https://img.shields.io/badge/C++-Programming-blue?style=for-the-badge&logo=cplusplus)
+![MATLAB](https://img.shields.io/badge/MATLAB-Numerical%20Computing-orange?style=for-the-badge&logo=mathworks)
+![R](https://img.shields.io/badge/R-Statistics-blue?style=for-the-badge&logo=r)
+
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-orange?style=for-the-badge&logo=pytorch)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Machine%20Learning-orange?style=for-the-badge&logo=tensorflow)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-yellow?style=for-the-badge&logo=scikitlearn)
+
+![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-blue?style=for-the-badge&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple?style=for-the-badge&logo=pandas)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-green?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-Databases-lightgrey?style=for-the-badge&logo=mysql)
+![Excel](https://img.shields.io/badge/Excel-Finance-green?style=for-the-badge&logo=microsoftexcel)
+![Git](https://img.shields.io/badge/Git-Version%20Control-red?style=for-the-badge&logo=git)
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/micol-cavazzoli)
+- [micol.cavazzoli@gmail.com](mailto:micol.cavazzoli@gmail.com)
+- [micol.cavazzoli@mail.polimi.it](mailto:micol.cavazzoli@mail.polimi.it)
