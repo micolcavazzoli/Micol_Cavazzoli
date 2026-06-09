@@ -16,16 +16,18 @@ Here you can find selected projects in Quantitative Finance, Financial Engineeri
 | **Rough Volatility Models** |Developed a Python library for option pricing and model calibration under the Rough Heston framework. Implemented the classical Heston model as a benchmark and compared the resulting volatility surfaces and pricing performance. | Python | [Repo](https://github.com/micolcavazzoli/Rough-Volatility-Models) |
 
 ## Technical Skills
-
+### Programming 
 ![Python](https://img.shields.io/badge/Python-Programming-blue?style=for-the-badge&logo=python)
 ![C++](https://img.shields.io/badge/C++-Programming-blue?style=for-the-badge&logo=cplusplus)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Numerical%20Computing-orange?style=for-the-badge&logo=mathworks)
 ![R](https://img.shields.io/badge/R-Statistics-blue?style=for-the-badge&logo=r)
 
+### Machine Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-orange?style=for-the-badge&logo=pytorch)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Machine%20Learning-orange?style=for-the-badge&logo=tensorflow)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-yellow?style=for-the-badge&logo=scikitlearn)
 
+### Data Tools
 ![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-blue?style=for-the-badge&logo=numpy)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple?style=for-the-badge&logo=pandas)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-green?style=for-the-badge)
