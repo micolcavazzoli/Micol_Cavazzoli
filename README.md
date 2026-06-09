@@ -13,6 +13,7 @@ Here you can find selected projects in Quantitative Finance, Financial Engineeri
 | **Early Earning System - Market Anomaly Detection** | Built machine learning models to detect financial markets anomalies, enabling timely risk alerts and improving detection reliability. | PyTorch, Scikit-learn | [Repo](https://github.com/micolcavazzoli/Early-Earning-System-Market-Anomaly-Detection) |
 | **Optiver Realized Volatility Prediction** | Developed LSTM neural network to forecast short-term realized volatility using high-frequency financial data. Compared their performance with traditional statistical approaches to evaluate the trade-off between predictive accuracy and model interpretability. | Python, R, TensorFlow | [Repo](https://github.com/micolcavazzoli/Optiver-Realized-Volatility-Prediction) |
 | **Lookback Option Pricing** | Developed a C++ Monte Carlo pricing engine for European floating-strike lookback options in the Black-Scholes model, and built a VBA-based Excel interface connected via Dynamic Link Library (DLL). | C++, VBA, Excel | [Repo](https://github.com/micolcavazzoli/ITProject_Cavazzoli_Tomaino) |
+| **Rough Volatility Models** |Developed a Python library for option pricing and model calibration under the Rough Heston framework. Implemented the classical Heston model as a benchmark and compared the resulting volatility surfaces and pricing performance. | Python | [Repo](https://github.com/micolcavazzoli/Rough-Volatility-Models) |
 
 ## Technical Skills
 
